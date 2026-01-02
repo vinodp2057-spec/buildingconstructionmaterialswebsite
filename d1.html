@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  font-size: 17px;
+}
+
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%; 
+  min-height: 100%;
+}
+
+.content {
+  position: fixed;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.01);
+  color: #f1f1f1;
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 300px;
+}
+a:link, a:visited {
+  background-color: #0a9647;
+  color: white;
+
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0;
+}
+
+#myBtn {
+  width: 200px;
+  font-size: 18px;
+  padding: 10px;
+  border: none;
+  background: #000;
+  
+  cursor: pointer;
+}
+
+#myBtn:hover {
+  background: #ddd;
+  color: black;
+}
+</style>
+</head>
+<body>
+
+<video height="100vh" max-width:none; autoplay muted loop id="myVideo">
+  <source src="video3.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+<center>
+<div  class="content">
+  
+    
+                <button  style="padding: 15px;
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: none;
+    margin: 0;
+
+    cursor: pointer;
+    background-color:rgb(25, 169, 25);
+    color: white;
+    width: 70px;
+    
+    
+    font-size: 16px;"><a href="d2.html">Login</a> </button>
+
+
+</div>
+</center>
+
+<script>
+var video = document.getElementById("myVideo");
+var btn = document.getElementById("myBtn");
+
+function myFunction() {
+  if (video.paused) {
+    video.play();
+    btn.innerHTML = "Pause";
+  } else {
+    video.pause();
+    btn.innerHTML = "Play";
+  }
+}
+</script>
+<script>
+  
+
+          var name=document.getElementById("pword").value;
+            localStorage.setItem("passwordvalues", name);
+            
+
+
+            var name=document.getElementById("tArea").value;
+            localStorage.setItem("textareavalue", name);
+            return false;
+            passvalues.href='day1.html'
+        
+    </script>
+    <script>
+      function passvalues()
+        {
+            var name=document.getElementById("name1").value;
+            localStorage.setItem("textvalues", name);
+            
+
+            var name=document.getElementById("name2").value;
+            localStorage.setItem("textvalue", name);
+            
+
+            var name=document.getElementById("email").value;
+            localStorage.setItem("emailvalues", name);
+            
+
+
+            var name=document.getElementById("pword").value;
+            localStorage.setItem("passwordvalues", name);
+            
+
+
+            var name=document.getElementById("tArea").value;
+            localStorage.setItem("textareavalue", name);
+            return false;
+            passvalues.href='day1.html'
+        }
+    </script>
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta name="google-signin-scope" content="profile email">
+          <meta name="google-signin-client_id" content="MY_CLIENT_ID_ON_GOOGLE_DEV.apps.googleusercontent.com">
+          <!-- To integrate Google Sign-in -->
+          <script src="https://apis.google.com/js/api.js"></script>
+          <script src="https://apis.google.com/js/platform.js" async defer></script>
+       </head>
+        
+</head>
+<style type=text/css>
+               ul {list-style-type: none; margin: 0; padding: 0; background-color: rgb(42,157,143); overflow: hidden;}
+                li{float: left;} 
+                li a:link{display: block; color: black; padding: 10px; text-decoration: none;}
+                li a:visited{color: orange;}
+                li a:hover {background-color: rgb(38,70,83); color: blue;}
+                li a.active {background-color: rgb(138,177,125); color: red;}
+               .leftdiv
+               {
+               float: up;
+               }
+               .rightdiv
+               {
+               float: down;
+               width: 100px;
+               }
+                
+             
+
+               
+               div
+               {
+               padding : 1%;
+               color: blue;
+               background color: white;
+               width: 40%;
+               border: blue;
+               }
+               span{
+               
+               color : blue;
+               background-color: white;
+               margin: 8px;
+               font-size: 25x;
+               }
+
+               .sprite {
+               display:block;
+               position:relative;
+               width:50px;
+               height:50px;
+               border:1px solid red;
+               overflow:hidden;
+               }
+               #fb { 
+               position:absolute;
+               top:0;
+               left:0;
+               } 
+               #fb:hover {
+               position:absolute;
+               top:-50px;
+               left:0;
+               }
+        form
+        {   
+        
+        color : blue;
+               background-color: white;
+               margin: 8px;
+               font-size: 25x;
+        }
+        #myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+.content {
+  position: fixed;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.1);
+  color: white;
+
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+        
+        
+            </style>
+<body>
+    <script>
+        var video = document.getElementById("myVideo");
+
+// Get the button
+var btn = document.getElementById("myBtn");
+
+// Pause and play the video, and change the button text
+function myFunction() {
+  if (video.paused) {
+    video.play();
+    btn.innerHTML = "Pause";
+  } else {
+    video.pause();
+    btn.innerHTML = "Play";
+  }
+}
+        
+        function passvalues()
+        {
+            var name=document.getElementById("name1").value;
+            localStorage.setItem("textvalues", name);
+            
+
+            var name=document.getElementById("name2").value;
+            localStorage.setItem("textvalue", name);
+            
+
+            var name=document.getElementById("email").value;
+            localStorage.setItem("emailvalues", name);
+            
+
+
+            var name=document.getElementById("pword").value;
+            localStorage.setItem("passwordvalues", name);
+            
+
+
+            var name=document.getElementById("tArea").value;
+            localStorage.setItem("textareavalue", name);
+            return false;
+            passvalues.href='day1.html'
+        }
+    </script>
+<body  style="text-align: center;justify-items: center;">
+   <div   style="display: flex;">
+    <video height="100vh"  autoplay muted loop id="myVideo">
+  <source  src="video3.mp4" type="video/mp4">
+</video>
+   </div>
+<div  class="content">         
+        <form  class="content" action="d3.html">
+            <fieldset form="signup" width=10px; style="border-style:solid; color : white border-width:20px; padding:10px; text-align:left; border-radius: 20px; display:  inline-block; width: 500px; height: 500px; margin-bottom:40px;">
+                <legend><strong>Register</strong> </legend>
+
+                <label for="name1" >First Name: </label>
+                <input type="text" id="name1" name="name1" placeholder="Enter First Name" required/><br><br>
+                <label for="name2">Last Name:</label>
+                <input type="text" id="name2" name="name2"  placeholder="Enter Last Name" required/><br><br>
+
+                <p>Your Gender:</p>
+                <input type="radio" id="male" name="gender" value="Male"  required/>
+                <label for="male">Male</label></br>
+                <input type="radio" id="female" name="gender" value="Female"  required/>
+                <label for="female">Female</label></br>
+                <input type="radio" id="prefernotsay" name="gender" value="Prefer not say"  required/>
+                <label for="prefernotsay">Prefer Not Say</label>
+                
+                <br>
+                <br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="vinod@123gmail.com"  required/><br><br>
+
+                <label for="number">Number:</label>
+                <input type="text" id="number" name="Number" placeholder="123-456-7890" required/><br><br>
+
+                <label for="pword">Your Password: </label>
+                <input type="password" id="pword" name="pword" placeholder="**********" required/>
+                
+                <br>
+                <br>
+                <label for="comment">comment:</label>
+                <textarea name="comment" id="coment"></textarea></textarea>
+                
+                <br>
+                <br>
+                <form action="day1.html">
+                <input  style="padding: 15px;
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: none;
+
+    cursor: pointer;
+    background-color: #14ca30;
+    color: white;
+    width: 70px;
+    
+    font-size: 16px;"  type="submit" value="Submit" onclick="passvalues()"/>
+    </fieldset>
+                </form>
+                </nav> 
+</div>
+</body>
+</html>
+
+    

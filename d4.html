@@ -1,0 +1,298 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<style type=text/css>
+               ul {list-style-type: none; margin: 0; padding: 0; background-color: rgb(42,157,143); overflow: hidden;}
+                li{float: left;} 
+                li a:link{display: block; color: black; padding: 10px; text-decoration: none;}
+                li a:visited{color: orange;}
+                li a:hover {background-color: rgb(38,70,83); color: blue;}
+                li a.active {background-color: rgb(138,177,125); color: red;}
+               .leftdiv
+               {
+               float: up;
+               }
+               .rightdiv
+               {
+               float: down;
+               width: 100px;
+               }
+        
+
+ 
+               .div{
+               
+               padding : 1%;
+               color: blue;
+               background color: white;
+               width: 40%;
+               border: blue;
+               }
+               .span{
+               
+               color : blue;
+               background-color: white;
+               margin: 8px;
+               font-size: 25x;
+               }
+
+               .sprite {
+               display:block;
+               position:relative;
+               width:50px;
+               height:50px;
+               border:1px solid red;
+               overflow:hidden;
+               }
+               .fb { 
+               position:absolute;
+               top:0;
+               left:0;
+               } 
+               .fb:hover {
+               position:absolute;
+               top:-50px;
+               left:0;
+               }
+               body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+.profile-card {
+    
+    padding: 0px;
+    
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+}
+
+.profile-pic-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%; /* Makes the image round */
+    overflow: hidden;
+    position: relative;
+    cursor: pointer; /* Indicates it is clickable */
+    border: 3px solid #ddd;
+    
+}
+
+#profileImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.3s;
+}
+
+.upload-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.profile-pic-container:hover .upload-overlay {
+    opacity: 1;
+}
+
+h1 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+p {
+    margin: 0 0 20px;
+    color: gray;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+
+}
+.profile-badge{
+    border:1px solid #c1c1c1;
+    padding:5px;
+    position: relative;
+}
+
+.user-detail{
+    background-color: #fff;
+    position: relative;
+    padding:115px 0px 10px 0px;
+    color:#8B8B89;
+}
+.user-detail h3{
+    margin: 0px;
+    margin:0px 0px 5px 0px;
+    color: #000;
+}
+.user-detail p{
+    font-size:14px;
+}
+.user-detail .btn{
+    margin-bottom:10px;
+    background-color: #fff;
+    border:1px solid #DEDEDE;
+    border-radius: 0px;
+    color:black;
+}
+.user-detail .btn i{
+    color:#D35B4D;
+    padding-right:18px;
+}
+.profile-pic{
+    position: absolute;
+    height:120px;
+    width:120px;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0px;
+    z-index: 1001;
+    padding: 10px;
+}
+.profile-pic img{
+   
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px 0px #c1c1c1;
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+}   
+
+
+
+            </style>
+<body>
+<div style="border-style: solid;  box-sizing: border-box; border-color: black; border-radius: 8px; width: 500px;">
+     <div class="user-detail text-center">       
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 col-md-offset-4 col-sm-6 col-xs-12 profile-badge">
+                <!-- <img src="https://dummyimage.com/600x400/000/"> -->
+                
+                </div>
+             <div class="profile-pic">
+                 
+                        <img alt="User Pic" src="https://d30y9cdsu7xlg0.cloudfront.net/png/138926-200.png" id="profile-image1" height="200">
+                        <input id="profile-image-upload" class="hidden" type="file" onchange="previewFile()" >
+                        <div style="color:#999;" >  </div>
+                        
+                </div>
+                <div class="user-detail text-center">
+                 
+                  <div >
+
+
+
+      <p> First Name: </p>
+    <span id="name1"></span>
+    <br>
+    <br>
+    <p>Last Name: </p>
+    <span id="name2"></span>
+    <br>
+    <br>
+    <p>Email: </p>
+    <span id="email"></span>
+    <br>
+    <br>
+    <p>Why I support this campaign: </p>
+    <span id="tArea"></span>
+    <center>
+    <button ><a  style="text-decoration: none; margin: 0%; color: white;" href="d3.html">backbutton</a></button>
+    </center>
+</div>
+                </div>
+   <script>
+
+
+    
+    document.getElementById('fileInput').addEventListener('change', function(event) {
+    const file = event.target.files[0];
+    if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            // Set the source of the profile image to the selected file's data URL
+            document.getElementById('profileImage').src = e.target.result;
+        };
+        // Read the image file as a Data URL
+        reader.readAsDataURL(file);
+    }
+});
+
+// A function that would handle the actual upload to a server
+function uploadImageToServer() {
+    const fileInput = document.getElementById('fileInput');
+    if (fileInput.files.length > 0) {
+        alert("Image selected. You would use a back-end service (like PHP/Node.js) here to upload and save the file to a database or server directory.");
+        // Code to send the file to a server goes here (e.g., using fetch() or XMLHttpRequest)
+    } else {
+        alert("Please select an image first.");
+    }
+}
+
+
+
+    document.getElementById("name1").innerHTML=localStorage.getItem("textvalues");
+    document.getElementById("name2").innerHTML=localStorage.getItem("textvalue");
+    document.getElementById("email").innerHTML=localStorage.getItem("emailvalues");
+    document.getElementById("pword").innerHTML=localStorage.getItem("passwordvalues");
+    document.getElementById("tArea").innerHTML=localStorage.getItem("textArea");
+    
+
+
+</script>
+<script>
+     function previewFile() {
+  var preview = document.querySelector('img');
+  var file    = document.querySelector('input[type=file]').files[0];
+  var reader  = new FileReader();
+
+  reader.addEventListener("load", function () {
+    preview.src = reader.result;
+  }, false);
+
+  if (file) {
+    reader.readAsDataURL(file);
+  }
+}
+                      $(function() {
+            $('#profile-image1').on('click', function() {
+                $('#profile-image-upload').click();
+            });
+        });
+        
+</script>
+</body>
+</html>
+
